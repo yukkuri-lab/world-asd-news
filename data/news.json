@@ -1,5 +1,22 @@
 [
   {
+    "title": "A microexon regulatory code reveals autism-linked genetic variation",
+    "link": "https://www.nature.com/articles/s41586-026-11119-w",
+    "pubDate": "Wed, 14 Oct 2026 00:00:00 +0000",
+    "source": "Nature",
+    "contentSnippet": "",
+    "id": "aHR0cHM6Ly93d3cubmF0dXJlLmNvbS9hcnRpY2xlcy9zNDE1ODYtMDI2LTExMTE5LXc=",
+    "summary": "TITLE: 自閉症に関係する新たな遺伝子の仕組みを発見\n- 脳の働きに影響する新しい遺伝子の仕組みが解明されました。\n- 将来のより良い支援や特性の理解につながる研究成果です。\n- 日々の特性へのアプローチ方法のヒントが期待されています。",
+    "country": "UK",
+    "category": "研究",
+    "reliability": "★★★",
+    "parentMeaning": "我が子の特性の背景にある科学的理解が深まる一歩です。",
+    "todayAction": "子どもの今の様子を温かく見守り、日々の小さな成長をメモしましょう。",
+    "japanHint": "日本でも最新の脳科学の研究が進み、子どもたち一人ひとりに合ったより優しい支援や環境づくりに活かされていくことが楽しみですね。",
+    "targetAge": "共通",
+    "fetchedAt": "2026-12-06T18:29:44.160Z"
+  },
+  {
     "title": "Transcriptomic convergence and the female protective effect in autism",
     "link": "https://www.nature.com/articles/s41586-026-11236-6",
     "pubDate": "Wed, 4 Nov 2026 00:00:00 +0000",
@@ -831,22 +848,5 @@
     "japanHint": "日本でも脳の健康に関する研究が進み、多くのお子さんが元気に学ぶ未来を期待します。",
     "targetAge": "共通",
     "fetchedAt": "2026-11-27T03:59:51.457Z"
-  },
-  {
-    "title": "X chromosome gene may explain autism’s sex bias",
-    "link": "https://www.thetransmitter.org/spectrum/x-chromosome-gene-may-explain-autisms-sex-bias/",
-    "pubDate": "Thu, 26 Nov 2026 05:00:27 +0000",
-    "source": "Spectrum News",
-    "contentSnippet": "“The field has been searching for this for a while,” says geneticist Donna Werling.",
-    "id": "aHR0cHM6Ly93d3cudGhldHJhbnNtaXR0ZXIub3JnL3NwZWN0cnVtL3gtY2hyb21vc29tZS1nZW5lLW1heS1leHBsYWluLWF1dGlzbXMtc2V4LWJpYXMv",
-    "summary": "TITLE: ASDの性差、遺伝子が解明へ\n- 男の子に多く見られるASD（自閉スペクトラム症）の性差について、X染色体にある遺伝子の働きが関係している可能性が示されました。\n- この研究は、これまで謎とされてきたASDの特性が性別によって異なる理由を解き明かす、大切な一歩になると期待されています。\n- 将来的に、お子さん一人ひとりの性別に合わせた、より細やかなサポートや理解の深まりにつながる可能性を秘めています。",
-    "country": "US",
-    "category": "研究",
-    "reliability": "★★",
-    "parentMeaning": "ASDの特性が性別で異なる理由がわかるかも。",
-    "todayAction": "お子さんの個性を大切に、日々の成長を温かく見守りましょう。",
-    "japanHint": "日本でも性差を考慮した支援が広がり、一人ひとりに合ったサポートがもっと充実すると良いですね。",
-    "targetAge": "共通",
-    "fetchedAt": "2026-11-26T19:23:51.329Z"
   }
 ]
