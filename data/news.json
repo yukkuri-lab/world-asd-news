@@ -1,5 +1,22 @@
 [
   {
+    "title": "X chromosome gene may explain autism’s sex bias",
+    "link": "https://www.thetransmitter.org/spectrum/x-chromosome-gene-may-explain-autisms-sex-bias/",
+    "pubDate": "Thu, 26 Nov 2026 05:00:27 +0000",
+    "source": "Spectrum News",
+    "contentSnippet": "“The field has been searching for this for a while,” says geneticist Donna Werling.",
+    "id": "aHR0cHM6Ly93d3cudGhldHJhbnNtaXR0ZXIub3JnL3NwZWN0cnVtL3gtY2hyb21vc29tZS1nZW5lLW1heS1leHBsYWluLWF1dGlzbXMtc2V4LWJpYXMv",
+    "summary": "TITLE: 自閉症の男女差の謎に迫る遺伝子研究\n- X染色体上の特定の遺伝子が自閉症の男女比の違いに関係している可能性が示されました。\n- 長年謎だった「なぜ男の子に多いのか」という疑問を解く大きな手がかりとなります。\n- 将来的には、性別に応じたよりきめ細やかな理解や支援につながることが期待されます。",
+    "country": "US",
+    "category": "研究",
+    "reliability": "★★★",
+    "parentMeaning": "性別による特性の違いへの理解が深まり、我が子に合った対応のヒントになります。",
+    "todayAction": "男の子・女の子の違いにとらわれず、目の前のお子様の個性や特性をそのまま受け止めましょう。",
+    "japanHint": "日本でも性別による特性の現れ方の違いについて研究が進み、学校現場で個別性に合わせた支援がさらに充実することを期待したいですね。",
+    "targetAge": "共通",
+    "fetchedAt": "2026-12-07T03:07:12.612Z"
+  },
+  {
     "title": "A microexon regulatory code reveals autism-linked genetic variation",
     "link": "https://www.nature.com/articles/s41586-026-11119-w",
     "pubDate": "Wed, 14 Oct 2026 00:00:00 +0000",
@@ -831,22 +848,5 @@
     "japanHint": "日本でも脳の多様性を踏まえた個別支援が学校で広がることを期待します。",
     "targetAge": "小学生",
     "fetchedAt": "2026-11-27T03:59:36.636Z"
-  },
-  {
-    "title": "Scientists find a way to fight Alzheimer’s brain damage without removing toxic tau",
-    "link": "https://www.sciencedaily.com/releases/2026/10/261019093355.htm",
-    "pubDate": "Tue, 20 Oct 2026 05:52:35 EDT",
-    "source": "ScienceDaily",
-    "contentSnippet": "Scientists have found a promising way to protect the brain from Alzheimer’s-related damage by blocking immune cells that contribute to the destruction of neurons. In mice, the treatment preserved roughly 40% more tissue in memory centers and improved memory, even without removing harmful tau protein buildup.",
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5jZWRhaWx5LmNvbS9yZWxlYXNlcy8yMDI2LzEwLzI2MTAxOTA5MzM1NS5odG0=",
-    "summary": "TITLE: 脳を守り記憶力UPへ？未来に繋がる新研究\n- 脳の細胞を守り、記憶力を改善する新しい方法が、アルツハイマー病のマウス研究で見つかりました。\n- 有害なタンパク質を取り除かなくても効果があったため、脳の健康を守る新しい可能性を秘めています。\n- 将来、お子さんの記憶力や学びを助ける技術へと発展するかもしれません。",
-    "country": "US",
-    "category": "研究",
-    "reliability": "★★",
-    "parentMeaning": "脳の健康や記憶力向上への新たな希望を提示しています。",
-    "todayAction": "お子さんと一緒に、新しいことを学んだり、記憶力を高める遊びを取り入れてみましょう。",
-    "japanHint": "日本でも脳の健康に関する研究が進み、多くのお子さんが元気に学ぶ未来を期待します。",
-    "targetAge": "共通",
-    "fetchedAt": "2026-11-27T03:59:51.457Z"
   }
 ]
