@@ -1,5 +1,22 @@
 [
   {
+    "title": "Pangenome study uncovers new variants in genes linked to autism",
+    "link": "https://www.thetransmitter.org/spectrum/pangenome-study-uncovers-new-variants-in-genes-linked-to-autism/",
+    "pubDate": "Thu, 10 Dec 2026 05:00:55 +0000",
+    "source": "Spectrum News",
+    "contentSnippet": "The variants—found from people in Africa, the Middle East and South and Central Asia—were missed by standard approaches.",
+    "id": "aHR0cHM6Ly93d3cudGhldHJhbnNtaXR0ZXIub3JnL3NwZWN0cnVtL3Bhbmdlbm9tZS1zdHVkeS11bmNvdmVycy1uZXctdmFyaWFudHMtaW4tZ2VuZXMtbGlua2VkLXRvLWF1dGlzbS8=",
+    "summary": "TITLE: 世界の多様な遺伝子解析で自閉症の新しい原因候補を発見\n- アフリカや中東などの多様な人々の遺伝子を解析する最新研究が行われました。\n- これまでの標準的な方法では見逃されていた、自閉症に関連する新しい遺伝子の変異が発見されました。\n- 今後のより正確な理解や、一人ひとりに合ったサポートの発展につながることが期待されています。",
+    "country": "US",
+    "category": "研究",
+    "reliability": "★★★",
+    "parentMeaning": "我が子の特性の背景にある遺伝的な多様性を深く理解する手助けになります。",
+    "todayAction": "子どもの個性や特性は一人ひとり違うということを改めて認め、肯定的な言葉をかけてあげましょう。",
+    "japanHint": "日本でも多様な背景を持つ子どもたちへの研究が進み、より個性に寄り添った支援が広がることを期待したいですね。",
+    "targetAge": "共通",
+    "fetchedAt": "2026-12-10T10:13:36.955Z"
+  },
+  {
     "title": "Gene therapy improves phenotypes in a SHANK3 marmoset model of autism",
     "link": "https://www.nature.com/articles/s41586-026-11397-4",
     "pubDate": "Wed, 9 Dec 2026 00:00:00 +0000",
@@ -831,22 +848,5 @@
     "japanHint": "日本の教育現場でも、脳の多様性を理解し、一人ひとりの可能性を最大限に引き出す支援がもっと広がると嬉しいですね。",
     "targetAge": "小学生",
     "fetchedAt": "2026-11-27T19:19:52.397Z"
-  },
-  {
-    "title": "Epigenetic enzymes in autism spectrum disorder: a brain imaging study",
-    "link": "https://www.nature.com/articles/s41380-026-03978-6",
-    "pubDate": "Thu, 26 Nov 2026 00:00:00 +0000",
-    "source": "Nature",
-    "contentSnippet": "",
-    "id": "aHR0cHM6Ly93d3cubmF0dXJlLmNvbS9hcnRpY2xlcy9zNDEzODAtMDI2LTAzOTc4LTY=",
-    "summary": "TITLE: ASD脳機能、新たな手掛かり\n- この研究は、自閉スペクトラム症（ASD）のお子さんの脳の働きを詳しく調べたものです。\n- 遺伝子の働きを調整する「エピジェネティック酵素」という特別な物質が、ASDの脳機能と関連している可能性が示されました。\n- この発見は、ASDの特性理解や、将来的な支援方法の開発につながる大切な一歩となります。",
-    "country": "国際",
-    "category": "研究",
-    "reliability": "★★★",
-    "parentMeaning": "お子さんの特性理解が深まり、未来の支援につながる可能性を示唆します。",
-    "todayAction": "脳の多様性を肯定し、お子さんの「らしさ」を一緒に見つける時間を持ちましょう。",
-    "japanHint": "日本の学校でも、脳科学に基づいた一人ひとりに合った支援が広がることに期待します。",
-    "targetAge": "小学生",
-    "fetchedAt": "2026-11-27T03:59:11.933Z"
   }
 ]
