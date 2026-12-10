@@ -1,5 +1,22 @@
 [
   {
+    "title": "Gene therapy improves phenotypes in a SHANK3 marmoset model of autism",
+    "link": "https://www.nature.com/articles/s41586-026-11397-4",
+    "pubDate": "Wed, 9 Dec 2026 00:00:00 +0000",
+    "source": "Nature",
+    "contentSnippet": "",
+    "id": "aHR0cHM6Ly93d3cubmF0dXJlLmNvbS9hcnRpY2xlcy9zNDE1ODYtMDI2LTExMzk3LTQ=",
+    "summary": "TITLE: 遺伝子治療で自閉症の特性改善に期待\n- マーモセットを用いた研究でSHANK3遺伝子異常による特性が遺伝子治療で改善しました。\n- 脳の神経の働きを整えることで、今後の新たな治療法開発への大きな一歩となります。\n- まだ研究段階ですが、将来的な医療の選択肢が広がる希望の持てるニュースです。",
+    "country": "UK",
+    "category": "研究",
+    "reliability": "★★★",
+    "parentMeaning": "将来の医学の進歩による新たな治療法の可能性を知り、希望を持つことができます。",
+    "todayAction": "子どもの日々の頑張りを認め、リラックスして過ごせる温かい時間を作りましょう。",
+    "japanHint": "日本でも最先端の脳科学研究や治療法がいつか臨床に応用され、子どもたちの生きやすさに繋がる日が来ることを心から期待したいですね。",
+    "targetAge": "共通",
+    "fetchedAt": "2026-12-10T00:32:10.730Z"
+  },
+  {
     "title": "X chromosome gene may explain autism’s sex bias",
     "link": "https://www.thetransmitter.org/spectrum/x-chromosome-gene-may-explain-autisms-sex-bias/",
     "pubDate": "Thu, 26 Nov 2026 05:00:27 +0000",
@@ -831,22 +848,5 @@
     "japanHint": "日本の学校でも、脳科学に基づいた一人ひとりに合った支援が広がることに期待します。",
     "targetAge": "小学生",
     "fetchedAt": "2026-11-27T03:59:11.933Z"
-  },
-  {
-    "title": "Hierarchical distortions in structure-function coupling linked to multiscale neurobiological characteristics in autism",
-    "link": "https://www.nature.com/articles/s42003-026-11305-6",
-    "pubDate": "Mon, 26 Oct 2026 00:00:00 +0000",
-    "source": "Nature",
-    "contentSnippet": "",
-    "id": "aHR0cHM6Ly93d3cubmF0dXJlLmNvbS9hcnRpY2xlcy9zNDIwMDMtMDI2LTExMzA1LTY=",
-    "summary": "TITLE: ASD脳の特性、個性の輝きに繋がるヒント\n- ASDのお子さんの脳では、構造と機能の連携の仕方に多様なパターンがあることが最新の研究で示されました。\n- この研究は、お子さん一人ひとりの個性や行動の背景に、脳の働き方の違いが関わっている可能性を示唆しています。\n- 脳の多様性を理解することで、お子さんへの新しい声かけや、得意を伸ばす支援のヒントが得られます。",
-    "country": "国際",
-    "category": "研究",
-    "reliability": "★★★",
-    "parentMeaning": "ASDのお子さんの行動背景が脳の特性から理解できる。",
-    "todayAction": "お子さんの「好き」や「こだわり」を大切に育んでみましょう。",
-    "japanHint": "日本でも脳の多様性を踏まえた個別支援が学校で広がることを期待します。",
-    "targetAge": "小学生",
-    "fetchedAt": "2026-11-27T03:59:36.636Z"
   }
 ]
