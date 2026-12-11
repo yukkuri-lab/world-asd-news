@@ -1,5 +1,22 @@
 [
   {
+    "title": "Epigenetic enzymes in autism spectrum disorder: a brain imaging study",
+    "link": "https://www.nature.com/articles/s41380-026-03978-6",
+    "pubDate": "Thu, 26 Nov 2026 00:00:00 +0000",
+    "source": "Nature",
+    "contentSnippet": "",
+    "id": "aHR0cHM6Ly93d3cubmF0dXJlLmNvbS9hcnRpY2xlcy9zNDEzODAtMDI2LTAzOTc4LTY=",
+    "summary": "TITLE: 脳画像から解明するASDの新しい研究\n- 最新の脳画像研究によりASDの特性の背景にある脳の仕組みが少しずつ解き明かされています。\n- 目に見える体の仕組みがわかることで、子どもへの理解と適切な支援へのアプローチが広がります。\n- 科学的な解明が進むことで、将来的に一人ひとりに合わせた療育やサポートの発展が期待されます。",
+    "country": "UK",
+    "category": "研究",
+    "reliability": "★★★",
+    "parentMeaning": "我が子の特性の背景にある科学的理由を知り、より深く理解するためのヒントになります。",
+    "todayAction": "「脳の仕組みの違いによるものなんだな」と前向きな気持ちで子どもの特性を受け止めてみましょう。",
+    "japanHint": "日本でもこうした最新の研究成果が分かりやすく広まり、学校や療育現場での個別支援の質がさらに高まっていくと嬉しいですね。",
+    "targetAge": "共通",
+    "fetchedAt": "2026-12-11T11:26:52.494Z"
+  },
+  {
     "title": "Pangenome study uncovers new variants in genes linked to autism",
     "link": "https://www.thetransmitter.org/spectrum/pangenome-study-uncovers-new-variants-in-genes-linked-to-autism/",
     "pubDate": "Thu, 10 Dec 2026 05:00:55 +0000",
@@ -831,22 +848,5 @@
     "japanHint": "日本でも、科学的な知見が子どもたちの個性を尊重した教育や支援に生かされることを願います。",
     "targetAge": "幼児・小学生",
     "fetchedAt": "2026-11-27T19:19:40.021Z"
-  },
-  {
-    "title": "For decades, scientists may have misunderstood how brain cells work",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm",
-    "pubDate": "Thu, 26 Nov 2026 16:36:09 EST",
-    "source": "ScienceDaily",
-    "contentSnippet": "A major new study challenges a long-standing assumption about how the brain works, revealing that most neurons are versatile multitaskers rather than highly specialized workers. By analyzing recordings from 43 regions of the mouse brain, researchers discovered that although some neurons are dedicated to specific functions, most respond to a wide variety of information in remarkably distinct ways.",
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5jZWRhaWx5LmNvbS9yZWxlYXNlcy8yMDI2LzExLzI2MTEyNTA0NTMwMi5odG0=",
-    "summary": "TITLE: 脳はマルチタスクの達人！個性と才能を育む新常識\n- これまで「脳の細胞は特定の役割だけをこなす」と考えられていましたが、実は多くの細胞がたくさんの情報を同時に処理するマルチタスクの達人だと分かってきました。\n- この研究は、私たちの脳が想像以上に柔軟で、一人ひとりの個性に合わせた多様な働き方ができる可能性を示唆しています。\n- お子さんの独特な興味や、時には一見バラバラに見える行動も、脳の豊かな働きや多様な学びの一部と捉えるヒっかけになります。",
-    "country": "US",
-    "category": "研究",
-    "reliability": "★★",
-    "parentMeaning": "お子さんの脳の多様な働きを理解し、可能性を信じる力が湧きます。",
-    "todayAction": "お子さんのユニークな言動や興味を、脳の多様な働きとして温かく見守りましょう。",
-    "japanHint": "日本の教育現場でも、脳の多様性を理解し、一人ひとりの可能性を最大限に引き出す支援がもっと広がると嬉しいですね。",
-    "targetAge": "小学生",
-    "fetchedAt": "2026-11-27T19:19:52.397Z"
   }
 ]
