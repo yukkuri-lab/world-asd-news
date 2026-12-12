@@ -1,5 +1,22 @@
 [
   {
+    "title": "Genetic analysis of the X chromosome in neurological disorders",
+    "link": "https://www.nature.com/articles/s41582-026-01264-1",
+    "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+    "source": "Nature",
+    "contentSnippet": "",
+    "id": "aHR0cHM6Ly93d3cubmF0dXJlLmNvbS9hcnRpY2xlcy9zNDE1ODItMDI2LTAxMjY0LTE=",
+    "summary": "TITLE: X染色体と発達特性の新たな関係\n- X染色体の遺伝子解析により脳の発達に関する新しい発見がありました。\n- 男女での特性のあらわれ方の違いを解明する手がかりとなります。\n- 今後のより一人ひとりに合わせた支援につながることが期待されます。",
+    "country": "UK",
+    "category": "研究",
+    "reliability": "★★★",
+    "parentMeaning": "我が子の特性の背景にある科学的理由を知り、より深い理解につなげられます。",
+    "todayAction": "子どもの日々の様子で気になったことをメモ帳に新しく書き留めてみましょう。",
+    "japanHint": "日本でも最新の脳科学の研究成果が、日々の特別支援や子育ての工夫に優しく活かされるようになっていくと心強いですね。",
+    "targetAge": "共通",
+    "fetchedAt": "2026-12-12T11:45:16.965Z"
+  },
+  {
     "title": "Maternal infection and inflammation are not associated with childhood autistic traits in a large population-based cohort study",
     "link": "https://www.nature.com/articles/s41380-026-03985-7",
     "pubDate": "Fri, 11 Dec 2026 00:00:00 +0000",
@@ -831,22 +848,5 @@
     "japanHint": "日本でも、子どもたちの腸内環境と発達の関連を調べる研究が進み、個別化されたサポートに繋がることを期待します。",
     "targetAge": "幼児・小学生",
     "fetchedAt": "2026-11-27T19:19:15.866Z"
-  },
-  {
-    "title": "MECP2 in health and disease: Rett syndrome, MECP2 duplication syndrome and the path to treatment",
-    "link": "https://www.nature.com/articles/s41582-026-01275-y",
-    "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
-    "source": "Nature",
-    "contentSnippet": "",
-    "id": "aHR0cHM6Ly93d3cubmF0dXJlLmNvbS9hcnRpY2xlcy9zNDE1ODItMDI2LTAxMjc1LXk=",
-    "summary": "TITLE: MECP2遺伝子研究と神経発達症の未来\n- MECP2遺伝子の研究が、レット症候群など、いくつかの神経発達症の原因解明に役立つことが期待されています。\n- この研究は、将来的にこれらの症状を持つお子さんたちの新しい治療法の開発につながる可能性があります。\n- 遺伝子の理解が進むことで、一人ひとりに合ったサポートやケアの選択肢が増えることへの希望が見えてきます。",
-    "country": "国際",
-    "category": "研究",
-    "reliability": "★★★",
-    "parentMeaning": "遺伝子研究が将来の治療やサポートに繋がる希望を示す。",
-    "todayAction": "最新の科学の進歩に触れ、未来への希望を感じてみましょう。",
-    "japanHint": "最先端の研究が日本の子どもたちにも届き、個別支援に活かされる未来を願いますね。",
-    "targetAge": "共通",
-    "fetchedAt": "2026-11-27T19:19:28.635Z"
   }
 ]
