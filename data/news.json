@@ -1,5 +1,22 @@
 [
   {
+    "title": "Maternal infection and inflammation are not associated with childhood autistic traits in a large population-based cohort study",
+    "link": "https://www.nature.com/articles/s41380-026-03985-7",
+    "pubDate": "Fri, 11 Dec 2026 00:00:00 +0000",
+    "source": "Nature",
+    "contentSnippet": "",
+    "id": "aHR0cHM6Ly93d3cubmF0dXJlLmNvbS9hcnRpY2xlcy9zNDEzODAtMDI2LTAzOTg1LTc=",
+    "summary": "TITLE: 妊娠中の感染症とASDの関連はなし最新調査\n- 大規模な追跡調査により、妊娠中の母親の感染症や炎症と、子どもの自閉スペクトラム特性には直接的な関係がないことが明らかにされました。\n- これまでの不安を和らげる科学的な安心のデータとして、保護者の心の負担を軽くしてくれます。\n- 過去の原因探しよりも、今目の前のお子さまの個性に合わせた関わりに集中する大切さを後押ししてくれます。",
+    "country": "UK",
+    "category": "研究",
+    "reliability": "★★★",
+    "parentMeaning": "妊娠中の出来事が原因だったのではという過去の不安や罪悪感を軽くしてくれます。",
+    "todayAction": "今日はお子さまとゆっくり目を合わせて、一緒に好きな絵本や遊びを楽しみましょう。",
+    "japanHint": "日本でも「原因は何だったの？」と悩み続ける親御さんは多いです。こういう科学的な新事実が広がり、誰もが安心して子育てできる環境になるといいですね。",
+    "targetAge": "共通",
+    "fetchedAt": "2026-12-12T03:00:27.500Z"
+  },
+  {
     "title": "Epigenetic enzymes in autism spectrum disorder: a brain imaging study",
     "link": "https://www.nature.com/articles/s41380-026-03978-6",
     "pubDate": "Thu, 26 Nov 2026 00:00:00 +0000",
@@ -831,22 +848,5 @@
     "japanHint": "最先端の研究が日本の子どもたちにも届き、個別支援に活かされる未来を願いますね。",
     "targetAge": "共通",
     "fetchedAt": "2026-11-27T19:19:28.635Z"
-  },
-  {
-    "title": "Genetic analysis of the X chromosome in neurological disorders",
-    "link": "https://www.nature.com/articles/s41582-026-01264-1",
-    "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
-    "source": "Nature",
-    "contentSnippet": "",
-    "id": "aHR0cHM6Ly93d3cubmF0dXJlLmNvbS9hcnRpY2xlcy9zNDE1ODItMDI2LTAxMjY0LTE=",
-    "summary": "TITLE: X染色体と神経発達の関連研究\n- X染色体の遺伝子を詳しく調べ、神経発達の特性との関係を明らかにする研究が進んでいます。\n- 特に女の子に多いとされるX染色体に関わる研究で、発達の多様性への理解が深まる可能性があります。\n- この研究は、将来的に子どもたち一人ひとりに合ったサポートを考えるヒントになるかもしれません。",
-    "country": "国際",
-    "category": "研究",
-    "reliability": "★★★",
-    "parentMeaning": "女の子のASDの特性理解や、将来的な個別支援につながる期待があります。",
-    "todayAction": "子どもがどんな時に安心し、集中できるか、今日一日ゆっくり観察してみましょう。",
-    "japanHint": "日本でも、科学的な知見が子どもたちの個性を尊重した教育や支援に生かされることを願います。",
-    "targetAge": "幼児・小学生",
-    "fetchedAt": "2026-11-27T19:19:40.021Z"
   }
 ]
