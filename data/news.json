@@ -1,5 +1,22 @@
 [
   {
+    "title": "Acute and chronic postnatal p-cresol exposure induces strain- and sex-dependent neuroimmune and gut microbiome responses in BTBR T+ Itpr3tf/J and C57BL/6 J mice",
+    "link": "https://www.nature.com/articles/s41398-026-04552-y",
+    "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+    "source": "Nature",
+    "contentSnippet": "",
+    "id": "aHR0cHM6Ly93d3cubmF0dXJlLmNvbS9hcnRpY2xlcy9zNDEzOTgtMDI2LTA0NTUyLXk=",
+    "summary": "TITLE: 腸内細菌と脳の関係から見るASDの新しい研究\n- 腸内環境と脳の免疫反応のつながりについて、マウスを使った新しい研究が行われました。\n- 環境要因がどのようにASD特性に関わるのかを解明する手がかりとなっています。\n- 今後のよりよい支援やケア方法の発展につながることが期待されています。",
+    "country": "UK",
+    "category": "研究",
+    "reliability": "★★★",
+    "parentMeaning": "お子さんの腸内環境と行動の関連性を理解する新しい視点が得られます。",
+    "todayAction": "お子さんの普段の食事内容や、お腹の調子を優しく観察してみましょう。",
+    "japanHint": "日本でも「腸活」が注目されていますが、食生活がお子さんの心身にどう影響するか、今後の医療や療育の発展が楽しみですね。",
+    "targetAge": "共通",
+    "fetchedAt": "2026-12-13T09:29:56.144Z"
+  },
+  {
     "title": "MECP2 in health and disease: Rett syndrome, MECP2 duplication syndrome and the path to treatment",
     "link": "https://www.nature.com/articles/s41582-026-01275-y",
     "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
@@ -831,22 +848,5 @@
     "japanHint": "日本でも、お子さんのユニークな個性を見つける視点が、学校や支援機関にもっと広がることを期待します。",
     "targetAge": "小学生",
     "fetchedAt": "2026-11-28T03:47:33.870Z"
-  },
-  {
-    "title": "Living with Rett syndrome: a parent’s perspective",
-    "link": "https://www.nature.com/articles/s41582-026-01282-z",
-    "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
-    "source": "Nature",
-    "contentSnippet": "",
-    "id": "aHR0cHM6Ly93d3cubmF0dXJlLmNvbS9hcnRpY2xlcy9zNDE1ODItMDI2LTAxMjgyLXo=",
-    "summary": "TITLE: 親が語るレット症候群との日々\n- レット症候群の子どもを持つ親が、日々の暮らしや具体的な工夫を語っています。\n- 困難な状況でも希望を見つけ、前向きに子育てに取り組むヒントが得られます。\n- 他の保護者の経験から共感を得て、自分らしいサポートを見つけるきっかけになるでしょう。",
-    "country": "国際",
-    "category": "当事者の声",
-    "reliability": "★★★",
-    "parentMeaning": "他の親の経験から共感を得て、子育てのヒントを見つける機会。",
-    "todayAction": "自分の子育ての工夫や悩みを、信頼できる人と話してみる。",
-    "japanHint": "日本でも、さまざまな状況の親同士が本音で語り合える場がもっと増えると嬉しいです。",
-    "targetAge": "小学生",
-    "fetchedAt": "2026-11-27T19:19:03.034Z"
   }
 ]
