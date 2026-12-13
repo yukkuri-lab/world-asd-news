@@ -1,5 +1,22 @@
 [
   {
+    "title": "MECP2 in health and disease: Rett syndrome, MECP2 duplication syndrome and the path to treatment",
+    "link": "https://www.nature.com/articles/s41582-026-01275-y",
+    "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+    "source": "Nature",
+    "contentSnippet": "",
+    "id": "aHR0cHM6Ly93d3cubmF0dXJlLmNvbS9hcnRpY2xlcy9zNDE1ODItMDI2LTAxMjc1LXk=",
+    "summary": "TITLE: レット症候群の治療法研究の最前線\n- 遺伝子MECP2に関する最新の研究が進められています。\n- 病気のメカニズムの解明により、将来の治療法開発への期待が高まっています。\n- 今後の医療の進歩が、新たな療育や支援の選択肢につながる可能性があります。",
+    "country": "UK",
+    "category": "研究",
+    "reliability": "★★★",
+    "parentMeaning": "最新の医療研究の進展を知り、将来の治療への希望を持つことができます。",
+    "todayAction": "子どもの現在の健康状態や気になる様子を改めてメモしておきましょう。",
+    "japanHint": "日本でもこのような最先端の研究成果が早く共有され、将来の治療や安心につながる医療体制がさらに充実してほしいですね。",
+    "targetAge": "共通",
+    "fetchedAt": "2026-12-13T01:46:07.095Z"
+  },
+  {
     "title": "Genetic analysis of the X chromosome in neurological disorders",
     "link": "https://www.nature.com/articles/s41582-026-01264-1",
     "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
@@ -831,22 +848,5 @@
     "japanHint": "日本でも、さまざまな状況の親同士が本音で語り合える場がもっと増えると嬉しいです。",
     "targetAge": "小学生",
     "fetchedAt": "2026-11-27T19:19:03.034Z"
-  },
-  {
-    "title": "Acute and chronic postnatal p-cresol exposure induces strain- and sex-dependent neuroimmune and gut microbiome responses in BTBR T+ Itpr3tf/J and C57BL/6 J mice",
-    "link": "https://www.nature.com/articles/s41398-026-04552-y",
-    "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
-    "source": "Nature",
-    "contentSnippet": "",
-    "id": "aHR0cHM6Ly93d3cubmF0dXJlLmNvbS9hcnRpY2xlcy9zNDEzOTgtMDI2LTA0NTUyLXk=",
-    "summary": "TITLE: 腸内環境と脳の発達：マウス研究から新たな示唆\n- この研究は、おなかの調子（腸内環境）と脳の働き（神経や免疫）に深い関係があることを、マウスを使った実験で調べています。\n- 特に、腸内細菌から作られるある物質が、生まれてすぐの時期に脳の発達に影響を与える可能性が示されました。\n- この影響は、個体の体質や性別によって異なることも分かり、一人ひとりに合わせたケアの大切さを考えさせられます。",
-    "country": "国際",
-    "category": "研究",
-    "reliability": "★★★",
-    "parentMeaning": "お子さんの腸の健康が、脳の発達とつながる可能性を示唆。",
-    "todayAction": "今日から発酵食品や食物繊維を取り入れ、腸活を意識してみましょう。",
-    "japanHint": "日本でも、子どもたちの腸内環境と発達の関連を調べる研究が進み、個別化されたサポートに繋がることを期待します。",
-    "targetAge": "幼児・小学生",
-    "fetchedAt": "2026-11-27T19:19:15.866Z"
   }
 ]
