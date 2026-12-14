@@ -1,5 +1,22 @@
 [
   {
+    "title": "Living with Rett syndrome: a parent’s perspective",
+    "link": "https://www.nature.com/articles/s41582-026-01282-z",
+    "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+    "source": "Nature",
+    "contentSnippet": "",
+    "id": "aHR0cHM6Ly93d3cubmF0dXJlLmNvbS9hcnRpY2xlcy9zNDE1ODItMDI2LTAxMjgyLXo=",
+    "summary": "TITLE: レット症候群と暮らす家族のリアルな歩み\n- レット症候群のある子どもと暮らす保護者の貴重な体験談が紹介されています。\n- 日々の生活の中での工夫や、家族が直面する喜びと困難が描かれています。\n- 同じような特性を持つ子育てに向き合う親への大きな共感と励みになります。",
+    "country": "UK",
+    "category": "当事者の声",
+    "reliability": "★★★",
+    "parentMeaning": "似た境遇の親の体験を知ることで孤独感が和らぎ、心強い励みになります。",
+    "todayAction": "今日はお子さんと一緒にゆったり過ごし、がんばっている自分にご褒美をあげましょう。",
+    "japanHint": "日本でも、こうした保護者のリアルな体験談や思いを共有し合える安心のコミュニティがもっと広がると嬉しいですね。",
+    "targetAge": "共通",
+    "fetchedAt": "2026-12-14T09:53:54.634Z"
+  },
+  {
     "title": "Adult restoration of Shank2 rescues sociability via synaptic phosphoproteomic remodeling and posterior parietal network recovery",
     "link": "https://www.nature.com/articles/s41467-026-79715-y",
     "pubDate": "Sun, 13 Dec 2026 00:00:00 +0000",
@@ -831,22 +848,5 @@
     "japanHint": "脳の多様性を理解し、日本でも個々に合った支援がさらに進化する未来に期待が膨らみます。",
     "targetAge": "共通",
     "fetchedAt": "2026-11-28T03:46:51.311Z"
-  },
-  {
-    "title": "MIT discovers that aging weakens the brain’s nighttime cleaning system",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261114202137.htm",
-    "pubDate": "Wed, 18 Nov 2026 07:06:44 EST",
-    "source": "ScienceDaily",
-    "contentSnippet": "MIT researchers have discovered that the brain’s natural waste-removal system becomes significantly less effective during sleep as people age. The decline is linked to weaker deep-sleep brain waves and changes in blood flow, potentially offering new clues about why aging increases the risk of Alzheimer's disease and dementia. Surprisingly, some older adults retain the same powerful cleansing waves seen in younger people.",
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5jZWRhaWx5LmNvbS9yZWxlYXNlcy8yMDI2LzExLzI2MTExNDIwMjEzNy5odG0=",
-    "summary": "TITLE: MIT発見、加齢で脳の睡眠時浄化が低下\n- 脳が寝ている間に大切な老廃物を洗い流す仕組みが、歳をとると少しずつ弱まることがMITの研究で分かりました。\n- 深い眠りの時の脳波が弱まったり、脳の血流が変わったりすることが、この機能の低下に関係しているそうです。\n- しかし、若者と同じように脳をきれいに保つ力を持つ高齢者もいるので、質の良い睡眠が脳の健康に繋がる希望が見えます。",
-    "country": "US",
-    "category": "研究",
-    "reliability": "★★",
-    "parentMeaning": "子どもの脳の健康を守るために、質の良い睡眠がいかに大切か再確認できます。",
-    "todayAction": "家族みんなで、夜は静かに過ごし、脳がしっかり休める時間を作る工夫をしてみましょう。",
-    "japanHint": "子どもの睡眠は発達に重要なので、日本でも睡眠と脳の健康に関する研究や教育がもっと進んでほしいです。家庭でも質の良い睡眠環境を工夫したいですね。",
-    "targetAge": "幼児・小学生",
-    "fetchedAt": "2026-11-28T03:47:06.220Z"
   }
 ]
