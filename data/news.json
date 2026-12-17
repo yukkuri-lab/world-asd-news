@@ -1,5 +1,22 @@
 [
   {
+    "title": "Fragile X syndrome gene leads double life in neurons",
+    "link": "https://www.thetransmitter.org/spectrum/fragile-x-syndrome-gene-leads-double-life-in-neurons/",
+    "pubDate": "Thu, 17 Dec 2026 05:00:46 +0000",
+    "source": "Spectrum News",
+    "contentSnippet": "The FMR1 transcript does more than encode a protein—it also keeps energy metabolism in check in human neurons.",
+    "id": "aHR0cHM6Ly93d3cudGhldHJhbnNtaXR0ZXIub3JnL3NwZWN0cnVtL2ZyYWdpbGUteC1zeW5kcm9tZS1nZW5lLWxlYWRzLWRvdWJsZS1saWZlLWluLW5ldXJvbnMv",
+    "summary": "TITLE: 脳のエネルギー代謝と自閉症関連遺伝子の新発見\n- 自閉症に関連する遺伝子が、神経のエネルギーを調節する重要な役割を持つことが分かりました。\n- この遺伝子は単にタンパク質を作るだけでなく、脳の細胞が元気に働くためのバランスも保っています。\n- 脳のエネルギーの仕組みの解明は、将来のより効果的な支援や療育につながる大きな一歩です。",
+    "country": "US",
+    "category": "研究",
+    "reliability": "★★",
+    "parentMeaning": "脳の仕組みの理解が深まり、未来の支援への希望が持てます。",
+    "todayAction": "お子さまが疲れやすい時は、脳もエネルギーを使っていると優しく受け止め、こまめな休息を心がけましょう。",
+    "japanHint": "日本でも最新の脳科学の研究成果が、日々の療育や学校での合理的配慮に反映されていくことがとても楽しみですね。",
+    "targetAge": "共通",
+    "fetchedAt": "2026-12-17T16:14:43.533Z"
+  },
+  {
     "title": "Living with Rett syndrome: a parent’s perspective",
     "link": "https://www.nature.com/articles/s41582-026-01282-z",
     "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
@@ -831,22 +848,5 @@
     "japanHint": "日本でも、お子さん一人ひとりの特性に合わせた温かい支援がもっと広がると嬉しいです。",
     "targetAge": "小学生",
     "fetchedAt": "2026-11-28T17:56:06.749Z"
-  },
-  {
-    "title": "Loss of Angelman-linked UBE3A gene triggers stress response in neurons",
-    "link": "https://www.thetransmitter.org/spectrum/loss-of-angelman-linked-ube3a-gene-triggers-stress-response-in-neurons/",
-    "pubDate": "Thu, 19 Nov 2026 05:00:27 +0000",
-    "source": "Spectrum News",
-    "contentSnippet": "A failure to break down asparagine synthetase ultimately leads to stunted neuronal development.",
-    "id": "aHR0cHM6Ly93d3cudGhldHJhbnNtaXR0ZXIub3JnL3NwZWN0cnVtL2xvc3Mtb2YtYW5nZWxtYW4tbGlua2VkLXViZTNhLWdlbmUtdHJpZ2dlcnMtc3RyZXNzLXJlc3BvbnNlLWluLW5ldXJvbnMv",
-    "summary": "TITLE: 脳の発達に関わる遺伝子の研究、新たな発見。\n- 私たちの脳が健やかに成長するためには、たくさんの遺伝子が大切な働きをしています。\n- ある特定の遺伝子がうまく機能しないと、脳の神経細胞にストレスがかかり、発達に影響が出ることが分かってきました。\n- この基礎研究は、将来、一人ひとりの脳の特性に合わせた、きめ細やかなサポートを考えるヒントになるかもしれません。",
-    "country": "US",
-    "category": "研究",
-    "reliability": "★★",
-    "parentMeaning": "脳の発達メカニズム理解が、将来の個別支援へつながる可能性。",
-    "todayAction": "子どもたちの脳の発達を支える科学の進歩に希望を持つ。",
-    "japanHint": "脳の多様性を理解し、日本でも個々に合った支援がさらに進化する未来に期待が膨らみます。",
-    "targetAge": "共通",
-    "fetchedAt": "2026-11-28T03:46:51.311Z"
   }
 ]
