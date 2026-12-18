@@ -1,5 +1,22 @@
 [
   {
+    "title": "Disruption of shared neural representations of self and others’ aversive experiences in the ventromedial prefrontal cortex of Shank3-deficient mice",
+    "link": "https://www.nature.com/articles/s41467-026-79795-w",
+    "pubDate": "Fri, 18 Dec 2026 00:00:00 +0000",
+    "source": "Nature",
+    "contentSnippet": "",
+    "id": "aHR0cHM6Ly93d3cubmF0dXJlLmNvbS9hcnRpY2xlcy9zNDE0NjctMDI2LTc5Nzk1LXc=",
+    "summary": "TITLE: 共感の仕組みに迫る！脳の最新研究\n- 脳の部位が他者の痛みを感じ取る仕組みについての新しい研究が発表されました。\n- ASD特性のあるマウスを用いた実験で、脳の神経回路の働きに特有の違いが確認されました。\n- 今後の共感を育む支援や療育のアプローチにつながる基礎研究として期待されています。",
+    "country": "UK",
+    "category": "研究",
+    "reliability": "★★★",
+    "parentMeaning": "我が子の「見えない共感の仕組み」を脳科学の視点から優しく理解するヒントになります。",
+    "todayAction": "子どものペースに寄り添い、安心できる環境を作って笑顔で過ごしましょう。",
+    "japanHint": "日本でも最新の脳科学の知見が日々の療育や学校での特別支援に優しく活かされると嬉しいですね。",
+    "targetAge": "共通",
+    "fetchedAt": "2026-12-18T16:01:50.680Z"
+  },
+  {
     "title": "Fragile X syndrome gene leads double life in neurons",
     "link": "https://www.thetransmitter.org/spectrum/fragile-x-syndrome-gene-leads-double-life-in-neurons/",
     "pubDate": "Thu, 17 Dec 2026 05:00:46 +0000",
@@ -831,22 +848,5 @@
     "japanHint": "日本でも睡眠と発達の関係研究が進み、一人ひとりに合ったサポートが増えるといいですね。",
     "targetAge": "小学生",
     "fetchedAt": "2026-11-28T17:55:54.440Z"
-  },
-  {
-    "title": "The autistic brain processes faces differently than scientists thought",
-    "link": "https://www.sciencedaily.com/releases/2026/10/261027063824.htm",
-    "pubDate": "Tue, 27 Oct 2026 23:02:38 EDT",
-    "source": "ScienceDaily",
-    "contentSnippet": "A major new study reveals that autistic children’s brains process faces differently, and those differences may begin earlier than scientists previously thought. Researchers found that brain signals associated with recognizing faces become more specialized as neurotypical children grow older, but show much less change in autistic children. The discovery could help explain why some autistic people have difficulty recognizing faces and reading emotions.",
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5jZWRhaWx5LmNvbS9yZWxlYXNlcy8yMDI2LzEwLzI2MTAyNzA2MzgyNC5odG0=",
-    "summary": "TITLE: 自閉症の子の脳、顔認識の特性\n- ASDの子どもたちの脳は、定型発達の子どもと異なる方法で顔を認識する特性があることが分かりました。\n- この顔認識の特性は、以前考えられていたよりもずっと幼い頃から見られる可能性があると研究は示唆しています。\n- お子さんが顔や表情を読み取るのが難しいと感じる理由を理解する、大切な手がかりになるでしょう。",
-    "country": "国際",
-    "category": "研究",
-    "reliability": "★★",
-    "parentMeaning": "お子さんの顔認識の特性を理解し、より良い支援へ。",
-    "todayAction": "絵本の登場人物の表情について一緒に話してみましょう。",
-    "japanHint": "日本でも、お子さん一人ひとりの特性に合わせた温かい支援がもっと広がると嬉しいです。",
-    "targetAge": "小学生",
-    "fetchedAt": "2026-11-28T17:56:06.749Z"
   }
 ]
