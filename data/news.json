@@ -1,5 +1,22 @@
 [
   {
+    "title": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+    "link": "https://www.nature.com/articles/s41586-026-11555-8",
+    "pubDate": "Mon, 21 Dec 2026 00:00:00 +0000",
+    "source": "Nature",
+    "contentSnippet": "",
+    "id": "aHR0cHM6Ly93d3cubmF0dXJlLmNvbS9hcnRpY2xlcy9zNDE1ODYtMDI2LTExNTU1LTg=",
+    "summary": "TITLE: 神経のストレス改善が発達の鍵に\n- アンゲルマン症候群における神経の仕組みが解明されました。\n- 脳内の持続的なストレス信号が特性の背景にあることが分かりました。\n- 今後の新たな支援やケア方法の開発につながる期待が高まっています。",
+    "country": "UK",
+    "category": "研究",
+    "reliability": "★★★",
+    "parentMeaning": "最先端の脳研究が進み、将来の安心な支援への希望につながります。",
+    "todayAction": "子どもの日々の頑張りを認め、ゆったりした気持ちでスキンシップをとる。",
+    "japanHint": "日本でも最新の脳科学研究に基づいた、子ども一人ひとりに寄り添った優しい療育やサポートがさらに広がっていくと嬉しいですね。",
+    "targetAge": "共通",
+    "fetchedAt": "2026-12-21T19:39:15.434Z"
+  },
+  {
     "title": "Disruption of shared neural representations of self and others’ aversive experiences in the ventromedial prefrontal cortex of Shank3-deficient mice",
     "link": "https://www.nature.com/articles/s41467-026-79795-w",
     "pubDate": "Fri, 18 Dec 2026 00:00:00 +0000",
@@ -831,22 +848,5 @@
     "japanHint": "日本の研究者も、この発見をASDの脳研究に応用できないか検討してほしいです。",
     "targetAge": "小学生",
     "fetchedAt": "2026-11-28T17:55:27.279Z"
-  },
-  {
-    "title": "Scientists discover hidden brain changes linked to common sleep disorders",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261104012303.htm",
-    "pubDate": "Sat, 07 Nov 2026 23:47:52 EST",
-    "source": "ScienceDaily",
-    "contentSnippet": "Scientists have discovered that sleep disorders are associated with structural changes in brain regions that control attention, decision-making, and emotions, potentially explaining why disrupted sleep can affect everyday thinking and behavior. The findings, drawn from 57 brain imaging studies, reveal both shared and disorder-specific patterns that could lead to more targeted treatments.",
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5jZWRhaWx5LmNvbS9yZWxlYXNlcy8yMDI2LzExLzI2MTEwNDAxMjMwMy5odG0=",
-    "summary": "TITLE: 子どもの睡眠と脳の新しい発見\n- 子どもの睡眠の質が、日中の集中力や感情の安定に深く関係していることが分かってきました。\n- この研究は、睡眠の乱れが、脳の働き（注意や感情を司る部分）に影響を与える可能性を示唆しています。\n- 将来的に、子どもの睡眠に合わせた、もっと効果的なサポート方法が見つかる希望につながる研究です。",
-    "country": "US",
-    "category": "研究",
-    "reliability": "★★",
-    "parentMeaning": "子どもの睡眠の質が、日中の学びや感情に深く関係すると分かる。",
-    "todayAction": "子どもの睡眠時間や寝室環境を優しく見直してみましょう。",
-    "japanHint": "日本でも睡眠と発達の関係研究が進み、一人ひとりに合ったサポートが増えるといいですね。",
-    "targetAge": "小学生",
-    "fetchedAt": "2026-11-28T17:55:54.440Z"
   }
 ]
