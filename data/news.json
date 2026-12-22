@@ -1,5 +1,22 @@
 [
   {
+    "title": "Spectrum 2026: Year in review",
+    "link": "https://www.thetransmitter.org/best-of-neuroscience-2026/spectrum-2026-year-in-review/",
+    "pubDate": "Mon, 21 Dec 2026 05:00:15 +0000",
+    "source": "Spectrum News",
+    "contentSnippet": "Revisit the most notable developments over the past 12 months of autism research—from changes at U.S. primate centers to a “historic” private investment for a multidisciplinary research network.",
+    "id": "aHR0cHM6Ly93d3cudGhldHJhbnNtaXR0ZXIub3JnL2Jlc3Qtb2YtbmV1cm9zY2llbmNlLTIwMjYvc3BlY3RydW0tMjAyNi15ZWFyLWluLXJldmlldy8=",
+    "summary": "TITLE: 自閉症研究の1年を振り返る\n- 世界で注目された最新の自閉症研究や支援の動向を総まとめしています。\n- 新しい研究体制や大規模な投資により、多角的な解明が進んでいます。\n- 日々の育児に希望をもたらす、科学的な前進の兆しが見えてきます。",
+    "country": "US",
+    "category": "研究",
+    "reliability": "★★★",
+    "parentMeaning": "世界の最新研究の方向性を知り、未来への希望を持つため。",
+    "todayAction": "子どもの「できた」や「好き」を一つ見つけてノートに記録する。",
+    "japanHint": "世界規模の研究の進展が、日本の現場での支援や理解の向上にも温かな追い風になることを期待したいですね。",
+    "targetAge": "共通",
+    "fetchedAt": "2026-12-22T03:07:33.049Z"
+  },
+  {
     "title": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
     "link": "https://www.nature.com/articles/s41586-026-11555-8",
     "pubDate": "Mon, 21 Dec 2026 00:00:00 +0000",
@@ -831,22 +848,5 @@
     "japanHint": "日本の小学校でも、体育の授業で達成度よりも『毎日体を動かす楽しさ』を重視する流れが広がると、子どもたちの心の健康にも繋がるといいな。",
     "targetAge": "小学生",
     "fetchedAt": "2026-11-28T17:55:12.098Z"
-  },
-  {
-    "title": "A little-known protein could be a powerful weapon against Alzheimer’s",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261114202233.htm",
-    "pubDate": "Wed, 18 Nov 2026 06:53:30 EST",
-    "source": "ScienceDaily",
-    "contentSnippet": "Scientists have uncovered a powerful natural defense against Alzheimer’s disease that could open the door to new treatments. By boosting a protein called SORLA, researchers significantly reduced toxic tau tangles, protected connections between brain cells, and prevented some of the brain shrinkage associated with neurodegeneration in mice. Removing the protein made the damage worse, highlighting its critical protective role.",
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5jZWRhaWx5LmNvbS9yZWxlYXNlcy8yMDI2LzExLzI2MTExNDIwMjIzMy5odG0=",
-    "summary": "TITLE: 脳を守る新しいタンパク質の発見\n- 脳の健康を保つ上で大切な役割を果たす新しいタンパク質が発見されました。\n- このタンパク質は、脳細胞のつながりを守り、脳の萎縮（いしゅく）を防ぐ可能性を秘めています。\n- 将来的に、ASDのお子さんの脳の成長や健康維持に向けた研究につながるかもしれません。",
-    "country": "US",
-    "category": "研究",
-    "reliability": "★★",
-    "parentMeaning": "脳の健康を守る研究の進展に期待が持てます。",
-    "todayAction": "質の良い睡眠と適度な運動を心がけましょう。",
-    "japanHint": "日本の研究者も、この発見をASDの脳研究に応用できないか検討してほしいです。",
-    "targetAge": "小学生",
-    "fetchedAt": "2026-11-28T17:55:27.279Z"
   }
 ]
