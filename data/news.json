@@ -1,5 +1,22 @@
 [
   {
+    "title": "Autism’s many genetic causes may share a surprising biological connection",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+    "pubDate": "Sat, 26 Dec 2026 19:46:06 EST",
+    "source": "ScienceDaily",
+    "contentSnippet": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary developmental delays, potentially revealing new opportunities for early intervention.",
+    "id": "aHR0cHM6Ly93d3cuc2NpZW5jZWRhaWx5LmNvbS9yZWxlYXNlcy8yMDI2LzEyLzI2MTIyMDAyNDE0My5odG0=",
+    "summary": "TITLE: 脳の発達の遅れは追いつける？新しい希望\n- 多様な遺伝子変異によるASDは、脳の初期発達において共通のプロセスに影響を与えることがマウスの研究で分かりました。\n- 驚くべきことに、これらの脳の混乱の多くは一時的な発達の遅れであることが判明しました。\n- この発見は、適切な時期に早期支援を行うことで、脳の発達をサポートできる新たな可能性を示唆しています。",
+    "country": "US",
+    "category": "研究",
+    "reliability": "★★★",
+    "parentMeaning": "脳のつまずきが一時的な遅れなら、これからの関わり方次第で大きな成長が期待できるという希望になります。",
+    "todayAction": "子どもの「できた！」という小さな成長をいつも以上に笑顔で褒めて、一緒に喜んでみましょう。",
+    "japanHint": "日本でも「発達の遅れはいつか追いつけるかもしれない」という視点が広がり、焦らずその子のペースに寄り添う温かい支援が増えるといいですね。",
+    "targetAge": "幼児・小学生",
+    "fetchedAt": "2026-12-27T16:46:32.844Z"
+  },
+  {
     "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
     "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
     "pubDate": "Tue, 22 Dec 2026 10:37:12 EST",
@@ -831,22 +848,5 @@
     "japanHint": "日本ではまだ「障害」という言葉が強いですが、子どもの「特性」を尊重する言葉選びが、家庭から学校、そして社会へと広がるきっかけになることを願います。",
     "targetAge": "小学生",
     "fetchedAt": "2026-11-29T02:54:34.805Z"
-  },
-  {
-    "title": "Behavioral phenomics in zebrafish; and more",
-    "link": "https://www.thetransmitter.org/spectrum/behavioral-phenomics-in-zebrafish-and-more/",
-    "pubDate": "Tue, 27 Oct 2026 04:00:18 +0000",
-    "source": "Spectrum News",
-    "contentSnippet": "Here is a roundup of autism-related news and research spotted around the web for the week of 26 October.",
-    "id": "aHR0cHM6Ly93d3cudGhldHJhbnNtaXR0ZXIub3JnL3NwZWN0cnVtL2JlaGF2aW9yYWwtcGhlbm9taWNzLWluLXplYnJhZmlzaC1hbmQtbW9yZS8=",
-    "summary": "TITLE: ASD行動理解へ、新たな研究まとめ\n- ASDの子どもの行動特性を理解するため、ゼブラフィッシュを使った新しい研究の動向が紹介されています。\n- この研究は、お子さんの「なぜ？」をより深く理解し、将来的なサポート方法を見つけるヒントになるかもしれません。\n- 世界中でASDに関する様々な研究やニュースが日々発表されており、お子さんの未来に繋がる情報が更新され続けています。",
-    "country": "US",
-    "category": "研究",
-    "reliability": "★★",
-    "parentMeaning": "子どもの行動の背景理解に繋がり、前向きな気持ちになれます。",
-    "todayAction": "子どもの行動を丁寧に観察し、新たな発見をメモしてみましょう。",
-    "japanHint": "日本でも、個々の子どもに合った支援につながる研究がもっと進み、わかりやすく情報が届くと良いですね。",
-    "targetAge": "幼児・小学生",
-    "fetchedAt": "2026-11-29T02:54:48.248Z"
   }
 ]
